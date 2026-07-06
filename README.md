@@ -37,6 +37,11 @@ Coloque os arquivos em `assets/` com estes nomes (a página troca sozinha):
 - `tiago.jpg` — foto do Tiago Gimenez (hoje mostra círculo verde com "T").
   Instagram dele: https://www.instagram.com/tiagonutrainer
 
+### 4b. Imagens do produto (placeholders tracejados na página)
+- `nutricao-ativadora-logo.png` — logo do plano (bloco verde de apresentação do produto)
+- `guia-suplementacao-mockup.png` — mockup do bônus Guia de Suplementação Natural
+- `produto-experts.png` — imagem do produto + Murilo e Tiago (dentro do box de preço)
+
 ### 5. Print do direct (bloco 16)
 O print do Instagram é **simulado em HTML/CSS** (`.ig-dm`), já sem @ visível,
 conforme o roteiro pede. Se preferir usar uma imagem real, substitua o bloco
@@ -47,7 +52,7 @@ O rodapé linka `privacidade.html`, `termos.html`, `contato.html` — criar ou a
 
 ## Preço configurado (versão preço 1)
 **12x de R$ 25 / R$ 247 à vista.**
-(Âncoras: consulta particular R$ 4.000–5.000/ano e preço cheio fora da página R$ 990.)
+(Âncoras: consulta R$ 4.000–5.000/ano no texto e preço cheio R$ 990 na escassez.)
 Para mudar pro preço 2 do roteiro (12x R$ 41 / R$ 397), edite o bloco `.price-callout`
 e a seção `.scarcity`.
 

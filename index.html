@@ -29,15 +29,6 @@
   <main class="content">
 
     <!-- ── 1 · HERO ───────────────────────────────────────────── -->
-    <div style="text-align:center;">
-      <span class="approved-badge">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M20 6 9 17l-5-5" />
-        </svg>
-        Pedido confirmado — falta só esse passo
-      </span>
-    </div>
-
     <span class="hero-eyebrow">Última coisa antes do seu acesso — é rapidinho</span>
     <h1 class="hero-title">
       Duas alunas fizeram o MESMO treino. Só uma mudou o corpo de verdade — e a diferença foi <span class="highlight-accent">uma coisa só</span>
@@ -87,7 +78,6 @@
     </div>
 
     <!-- ── 3 · MECANISMO: PROTEÍNA + CALORIAS ──────────────────── -->
-    <span class="kicker">O mecanismo</span>
     <h2 class="section-title">Seu corpo responde a duas coisas — só duas</h2>
     <div class="lead">
       <p>
@@ -225,9 +215,9 @@
 
     <!-- ── 7 · A SOLUÇÃO: NUTRIÇÃO ATIVADORA ───────────────────── -->
     <div class="product-lockup">
-      <span class="lockup-eyebrow">Plano</span>
-      <span class="lockup-name">Nutrição Ativadora</span>
-      <span class="lockup-sub">🥗 Alimentar 100% personalizado · feito sob medida pra você</span>
+      <!-- TROCAR pela logo real do plano: assets/nutricao-ativadora-logo.png -->
+      <img class="product-logo" src="assets/nutricao-ativadora-logo.png" alt="Plano Nutrição Ativadora" loading="lazy"
+           onerror="this.outerHTML='&lt;div class=&quot;ph-box ph-light&quot;&gt;LOGO — Plano Nutrição Ativadora&lt;br /&gt;(assets/nutricao-ativadora-logo.png)&lt;/div&gt;'" />
     </div>
 
     <div class="lead">
@@ -253,7 +243,6 @@
     </div>
 
     <!-- ── 8 · AUTORIDADE: TIAGO ───────────────────────────────── -->
-    <span class="kicker">Quem monta o seu plano</span>
     <h2 class="section-title">E não sou só eu por trás disso</h2>
     <div class="lead">
       <p>
@@ -275,14 +264,9 @@
         <li>Já trabalhou ao lado do <strong>Dr. Paulo Muzy</strong>, um dos médicos mais famosos do Brasil</li>
         <li>Foi ele que <strong>me preparou quando eu entrei pra competir</strong></li>
       </ul>
-      <blockquote class="expert-quote">
-        "Quando o assunto é alimentação pra mudar o corpo, o Tiago é exatamente o cara que eu gostaria de ter do meu lado. Por isso eu trouxe ele pra montar esse plano junto comigo pra vocês."
-        <cite>— Murilo</cite>
-      </blockquote>
     </div>
 
     <!-- ── 9 · COMO FUNCIONA ───────────────────────────────────── -->
-    <span class="kicker">Como funciona</span>
     <h2 class="section-title">Na prática, é simples assim:</h2>
     <ol class="steps">
       <li>Você garante a sua vaga aqui hoje.</li>
@@ -306,13 +290,15 @@
         <div class="check-mark" aria-hidden="true">🌿</div>
         <div class="check-content">
           <strong>Guia de Suplementação Natural <span class="bonus-tag">BÔNUS</span></strong>
+          <!-- TROCAR pelo mockup real do bônus: assets/guia-suplementacao-mockup.png -->
+          <img class="bonus-mockup" src="assets/guia-suplementacao-mockup.png" alt="Mockup do Guia de Suplementação Natural" loading="lazy"
+               onerror="this.outerHTML='&lt;div class=&quot;ph-box&quot;&gt;MOCKUP — Guia de Suplementação Natural&lt;br /&gt;(assets/guia-suplementacao-mockup.png)&lt;/div&gt;'" />
           <p>Eu e o Tiago vamos te mostrar o que realmente vale a pena tomar — e o que NÃO vale — pra potencializar o crescimento do músculo e a queima de gordura. Sem hormônio, sem manipulado, sem jogar dinheiro fora em pote de pó que não serve pra nada. Você sente o metabolismo funcionando melhor, o SONO melhorando e uma disposição muito maior no dia a dia — sem acordar com aquela sensação de que não descansou nada.</p>
         </div>
       </div>
     </div>
 
     <!-- ── 11 · ANCORAGEM ──────────────────────────────────────── -->
-    <span class="kicker">Sobre o valor</span>
     <h2 class="section-title">Agora deixa eu ser sincero com você</h2>
     <div class="lead">
       <p>
@@ -327,12 +313,29 @@
       </p>
     </div>
 
-    <!-- ── 12 · AUTO-PRECIFICAÇÃO ──────────────────────────────── -->
-    <div class="value-box">
-      <div class="value-q">Quanto vale saber que a sua alimentação tá trabalhando JUNTO com o seu treino — e não contra ele?</div>
-      <div class="value-q">Quanto vale parar de gastar dinheiro com suplemento errado e dieta errada?</div>
-      <div class="value-q">Quanto vale chegar daqui 30, 60, 90 dias, se olhar no espelho e pensar: "Agora sim. Agora meu corpo tá respondendo."?</div>
-      <p class="value-close">Eu imagino que isso valha bem mais do que o número que eu vou te mostrar agora.</p>
+    <!-- ── 12 · ANCORAGEM EMOCIONAL: O GASTO INVISÍVEL ─────────── -->
+    <div class="lead">
+      <p>
+        E antes de eu te falar o número, pensa rapidinho comigo no dinheiro que já saiu do seu bolso esse ano <strong>sem mudar nada no seu corpo</strong>:
+      </p>
+    </div>
+    <div class="spend-box">
+      <div class="spend-item">
+        <span class="spend-emoji" aria-hidden="true">💸</span>
+        <p>Aquele pote de suplemento "milagroso" que prometeu tudo… e tá lá no armário, pela metade.</p>
+      </div>
+      <div class="spend-item">
+        <span class="spend-emoji" aria-hidden="true">💸</span>
+        <p>A dieta da moda que você começou empolgada e não durou nem duas semanas.</p>
+      </div>
+      <div class="spend-item">
+        <span class="spend-emoji" aria-hidden="true">💸</span>
+        <p>Um fim de semana qualquer, uma ida no salão — dinheiro que vai embora e amanhã ninguém nem lembra.</p>
+      </div>
+      <div class="spend-item spend-win">
+        <span class="spend-emoji" aria-hidden="true">✅</span>
+        <p><strong>O seu plano Nutrição Ativadora custa menos do que qualquer uma dessas coisas.</strong> Só que aqui você não tá colocando dinheiro em promessa vazia: você tá investindo num time de profissionais que vai montar a SUA alimentação pra você alcançar a sua melhor versão nos próximos 3 meses.</p>
+      </div>
     </div>
 
     <!-- ── 13 · REVELAÇÃO DE PREÇO ─────────────────────────────── -->
@@ -345,14 +348,12 @@
 
     <div class="price-callout">
       <span class="price-tag">🥗 CONDIÇÃO ALUNA NOVA — SÓ NESSA PÁGINA</span>
-      <div class="price-anchors">
-        Consulta particular por um ano: <s>R$ 4.000 a R$ 5.000</s><br />
-        Preço fora dessa página: <s>R$ 990</s>
-      </div>
+      <!-- TROCAR pela imagem do produto + experts: assets/produto-experts.png -->
+      <img class="price-hero-img" src="assets/produto-experts.png" alt="Plano Nutrição Ativadora — Murilo e Tiago Gimenez" loading="lazy"
+           onerror="this.outerHTML='&lt;div class=&quot;ph-box&quot;&gt;IMAGEM — Produto + Murilo e Tiago&lt;br /&gt;(assets/produto-experts.png)&lt;/div&gt;'" />
       <div class="price-label">Seu plano Nutrição Ativadora completo, hoje:</div>
       <div class="price-new price-inst"><span class="price-inst-x">12x de</span>R$ 25</div>
       <div class="price-cash">ou <strong>R$ 247 à vista</strong></div>
-      <div class="price-includes">Cardápio personalizado com o seu nome · Atualização mensal gratuita por 3 meses · Guia de Suplementação Natural</div>
       <div class="price-micro">É coisa de R$ 1 por dia — pra nunca mais deixar seu resultado no chute.</div>
       <img class="compra-segura" src="assets/compra-segura.png" alt="Compra segura — bandeiras de cartão e Pix aceitos" loading="lazy" />
     </div>
@@ -487,47 +488,7 @@
       </p>
     </div>
 
-    <!-- ── 19 · CALLBACK LARISSA × TATIANE ─────────────────────── -->
-    <span class="kicker">Antes de você decidir</span>
-    <h2 class="section-title">Lembra da Larissa e da Tatiane</h2>
-    <div class="lead">
-      <p>
-        As duas treinaram. As duas tinham acesso ao BumbumFlix. As duas fizeram a Sequência Ativadora. A Larissa teve resultado? Teve. <strong>Mas a Tati teve outro nível de resultado.</strong>
-      </p>
-      <p>
-        Não porque ela era mais nova. Não porque tinha mais genética. Não porque tinha mais tempo sobrando. Mas porque ela <span class="highlight">parou de tentar adivinhar</span> e começou a comer do jeito certo pro corpo dela.
-      </p>
-      <p class="pull">
-        Às vezes, a diferença entre um resultado "legalzinho" e um resultado que muda como você se vê no espelho não é treinar mais. É alinhar a comida com o treino que você <strong>já vai fazer</strong>.
-      </p>
-      <p>E se você já decidiu que vai treinar… por que não fazer a parte que acelera tudo isso?</p>
-    </div>
-
-    <!-- ── 20 · FUTURE PACING 30/60/90 ─────────────────────────── -->
-    <div class="timeline">
-      <div class="tl-item">
-        <span class="tl-badge">Hoje</span>
-        <p>Você abre o seu plano no celular e pensa: <em>"Tá, hoje é isso aqui. Top."</em> Sem dúvida. Sem culpa. Sem ficar pulando de uma informação pra outra.</p>
-      </div>
-      <div class="tl-item">
-        <span class="tl-badge">30 dias</span>
-        <p>Você coloca uma roupa mais justa e percebe que a barriga tá mais lisa.</p>
-      </div>
-      <div class="tl-item">
-        <span class="tl-badge">60 dias</span>
-        <p>O bumbum mais firme, mais preenchido, mais redondo na legging.</p>
-      </div>
-      <div class="tl-item">
-        <span class="tl-badge">90 dias</span>
-        <p>Você tira uma foto de biquíni e pensa: <em>"Caramba… agora eu tô gostando do que eu tô vendo."</em></p>
-      </div>
-    </div>
-    <div class="lead">
-      <p>
-        E o melhor: sem ter vivido três meses de sofrimento. Sem ter cortado tudo que você gosta. Sem ter virado escrava da balança. Só treinando com o BumbumFlix e comendo de um jeito que finalmente faz sentido pro seu corpo.
-      </p>
-      <p class="pull">Eu não quero que você compre mais uma coisa. Eu quero que você tenha <span class="highlight-accent">o resultado que te fez entrar aqui hoje</span>.</p>
-    </div>
+    <!-- (callback Larissa × Tatiane + future pacing 30/60/90 removidos a pedido) -->
 
     <!-- ── FAQ ─────────────────────────────────────────────────── -->
     <h2 class="section-title">Ainda com alguma dúvida?</h2>
@@ -558,12 +519,7 @@
       </details>
     </div>
 
-    <!-- ── 21 · FECHAMENTO ─────────────────────────────────────── -->
-    <div class="lead section">
-      <p class="pull">
-        Se você já decidiu mudar o seu corpo, não começa pela metade. Começa com o treino certo <strong>e</strong> com a alimentação certa. Porque é assim que <span class="highlight-accent">o jogo vira</span>. 💪
-      </p>
-    </div>
+    <!-- (fechamento "não começa pela metade" removido a pedido) -->
 
     <!-- ── CTA final ───────────────────────────────────────────── -->
     <!-- TROCAR href pelo link de checkout (aceite do upsell 2) -->
