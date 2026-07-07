@@ -33,6 +33,14 @@ Coloque os arquivos em `assets/` com estes nomes (a página troca sozinha):
 > Instrução do roteiro: fotos naturais, transformação possível e crível
 > (nada exagerado), mas visualmente bonita. Formato retrato 3:4.
 
+- `tatiane-noronha.jpg` — foto da Tatiane em Fernando de Noronha, **formato 9:16**
+  (aparece com legenda de local + autorização de uso de imagem)
+
+### 3b. Carrossel Murilo + Tiago (card do nutricionista)
+- `murilo-tiago-1.jpg` / `murilo-tiago-2.jpg` / `murilo-tiago-3.jpg` — fotos dos
+  dois juntos, formato retrato 4:5. Carrossel de arrastar (scroll-snap, sem JS).
+  Dá pra adicionar/remover slides duplicando o `<div class="carousel-slide">`.
+
 ### 4. Foto do nutricionista
 - `tiago.jpg` — foto do Tiago Gimenez (hoje mostra círculo verde com "T").
   Instagram dele: https://www.instagram.com/tiagonutrainer
